@@ -1,0 +1,9 @@
+﻿Claude migration manifest - 2026-06-15
+
+Source: C:\Users\王文超\.claude
+Source: C:\Users\王文超\.claude.json
+Files in .claude: 656
+Bytes in .claude: 296706087
+Zip: claude_migration_full_2026-06-15.zip
+Zip bytes: 108885429
+SHA256: 941335E575E98A91C41BFC8817DAA49F15DDEAC357682657207B97FCAA950931
